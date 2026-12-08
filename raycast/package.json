@@ -1,0 +1,61 @@
+{
+  "$schema": "https://www.raycast.com/schemas/extension.json",
+  "name": "totonoi",
+  "title": "totonoi",
+  "description": "音声入力のフィラーを除き、AI エージェント向けのプロンプトに整える",
+  "icon": "icon.png",
+  "author": "komapotter",
+  "categories": ["Developer Tools", "Productivity"],
+  "license": "MIT",
+  "platforms": ["macOS"],
+  "commands": [
+    {
+      "name": "polish",
+      "title": "プロンプトに整える",
+      "description": "選択中のテキスト（なければクリップボード）を totonoi で整形し、その場で置き換える",
+      "mode": "no-view"
+    },
+    {
+      "name": "polish-form",
+      "title": "プロンプトに整える（入力）",
+      "description": "テキストエリアに入力して整形し、前面のアプリに貼り付ける",
+      "mode": "view"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "totonoiPath",
+      "type": "textfield",
+      "required": false,
+      "title": "totonoi のパス",
+      "description": "totonoi 実行ファイルのパス。Apple Silicon の Homebrew 既定は /opt/homebrew/bin/totonoi",
+      "default": "/opt/homebrew/bin/totonoi",
+      "placeholder": "/opt/homebrew/bin/totonoi"
+    },
+    {
+      "name": "format",
+      "type": "dropdown",
+      "required": false,
+      "title": "出力形式",
+      "description": "totonoi --format に渡す値",
+      "default": "plain",
+      "data": [
+        { "title": "plain", "value": "plain" },
+        { "title": "structured", "value": "structured" }
+      ]
+    }
+  ],
+  "dependencies": {
+    "@raycast/api": "^1.104.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.10",
+    "@types/react": "^19.0.10",
+    "typescript": "^5.9.3"
+  },
+  "scripts": {
+    "build": "ray build",
+    "dev": "ray develop",
+    "lint": "ray lint"
+  }
+}
