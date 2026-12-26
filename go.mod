@@ -7,7 +7,7 @@ toolchain go1.27.4
 require (
 	github.com/briandowns/spinner v1.23.2
 	github.com/kelseyhightower/envconfig v1.4.0
-	github.com/zalando/go-keyring v0.2.8
+	github.com/zalando/go-keyring v0.2.9
 	golang.org/x/term v0.27.0
 	gopkg.in/yaml.v3 v3.0.1
 )
